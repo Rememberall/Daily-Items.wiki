@@ -1,0 +1,3 @@
+Reminder om what the purpose is: 
+
+Dette er et uferdig prosjekt, men tanken var at vi ønsket å lage en liste av dagligvarer man "måtte" ha som egg, melk, smør, osv og generelt andre varer man har av og til med et alternativ å skrive utløpsdato. Ved å skrive utløpsdato, ville det være lettere for listen om å si ifra dersom det var behov for flere varer. Ettersom listen ble kjent med de vanligste varene man hadde, ville den begynne å si ifra dersom de mest kjøpte varene holdt på å gå ut på dato. Videre ville varene dukke opp som alternativer om man ønsket å legge dem ved til neste handletur. 
